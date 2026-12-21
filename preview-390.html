@@ -9,12 +9,14 @@
 </style>
 </head>
 <body>
-<iframe id="mobilePreview" src="./index.html" width="390" height="844" title="양군 핏 75 모바일 미리보기"></iframe>
+<iframe id="mobilePreview" width="390" height="844" title="양군 핏 75 모바일 미리보기" src="about:blank"></iframe>
 <script>
   (function(){
+    var f = document.getElementById('mobilePreview');
+    f.src = './index.html?cb=' + Date.now();
     function hideScrollbar(){
       try {
-        var d = document.getElementById('mobilePreview').contentDocument;
+        var d = f.contentDocument;
         if (!d || !d.head || d.getElementById('previewNoScroll')) return;
         var s = d.createElement('style');
         s.id = 'previewNoScroll';
@@ -22,7 +24,8 @@
         d.head.appendChild(s);
       } catch (e) {}
     }
-    window.addEventListener('load', function(){ hideScrollbar(); setTimeout(hideScrollbar, 300); });
+    f.addEventListener('load', function(){ hideScrollbar(); setTimeout(hideScrollbar, 300); });
+    window.addEventListener('load', function(){ hideScrollbar(); setTimeout(hideScrollbar, 500); });
   })();
 </script>
 </body>
