@@ -159,7 +159,7 @@
   .set-row{display:flex;flex-wrap:wrap;gap:6px}
   .set-pill{position:relative;width:44px;height:44px;border-radius:12px;background:#fff;border:1.5px solid #cfe0da;
     display:grid;place-items:center;font-weight:800;font-size:13px;color:#5a726c;cursor:pointer;user-select:none;flex-shrink:0}
-  .set-pill input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+  .set-pill input{position:absolute;inset:-2px;width:calc(100% + 4px);height:calc(100% + 4px);opacity:0;margin:0;cursor:pointer}
   .set-pill.on,.set-pill:has(input:checked){background:#10b981;border-color:#10b981;color:#fff}
   .pullup-card{background:#fffcf4;border:1px solid #fbe7b7;border-radius:18px;padding:14px;margin-bottom:12px;box-shadow:0 4px 14px rgba(180,83,9,.05)}
   .pullup-head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px}
@@ -237,9 +237,9 @@
   .preset{min-height:62px;border-radius:14px;background:#f8fbfa;border:1.5px solid #e2ede9;padding:8px 10px;text-align:left;display:flex;align-items:center;gap:8px;min-width:0}
   .preset:active{background:#e9f9f3;border-color:#10b981}
   .p-emoji{font-size:21px;flex-shrink:0}
-  .p-text{min-width:0}
-  .p-name{font-size:12.8px;font-weight:800;color:#213b35;line-height:1.25;word-break:keep-all;overflow-wrap:anywhere}
-  .p-meta{font-size:10.5px;color:#778f88;margin-top:2px}
+  .p-text{min-width:0;display:block;flex:1}
+  .p-name{display:block;font-size:12.8px;font-weight:800;color:#213b35;line-height:1.25;word-break:keep-all;overflow-wrap:anywhere}
+  .p-meta{display:block;font-size:10.5px;color:#778f88;margin-top:2px}
   .custom-add .form-row3{margin-top:2px}
   .meal-item{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px dashed var(--line)}
   .meal-item:last-child{border-bottom:0}
